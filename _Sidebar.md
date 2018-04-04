@@ -1,0 +1,1 @@
+* [FAQ](https://github.com/ACINQ/eclair-wallet/wiki/FAQ)
