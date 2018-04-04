@@ -15,3 +15,6 @@ No, and we do not have short term plans to release one.
 
 ## Can I restore my seed on another bitcoin wallet ?
 Yes. Your seed (the 24 words that eclair will display when you start it for the first time) is a standard BIP49 seed, which can be restored on any BIP49 compliant wallet. With Electrum for example, you would choose "I already have a seed", tick the BIP39 checkbox,and then select BIP49.
+
+## I already have installed the `testnet` version of Eclair Wallet. Can I also install the `mainnet` version ?
+Yes, they are 2 different, independent applications, with different identifiers and data directories. 
