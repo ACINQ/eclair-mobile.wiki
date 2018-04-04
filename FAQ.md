@@ -10,7 +10,7 @@ Not yet. Being able to receive payments means that you have to monitor the block
 ## I read that I can lose money if my node goes offline. Is it true ?
 No, see above: eclair can only send payments so it does not make sense for your peers to try and cheat you, they would publish states that gives then less money than the current state.
 
-## Is there an ios version of Eclair Wallet ?
+## Is there an iOS version of Eclair Wallet ?
 No, and we do not have short term plans to release one.
 
 ## Can I restore my seed on another bitcoin wallet ?
