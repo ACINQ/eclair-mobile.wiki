@@ -8,7 +8,7 @@ Eclair requires Android 5.0 or higher
 Not yet. Being able to receive payments means that you have to monitor the blockchain and react when your peer publishes an old state, which is both costly to implement and requires to be online typically once a day everyday, which may not be possible for mobile wallets that could be offline for days.
 
 ## I read that I can lose money if my node goes offline. Is it true ?
-No, see above: eclair can only send payments so it does not make sense for your peers to try and cheat you, they would publish states that gives then less money than the current state.
+No, see above: eclair can only send payments so it does not make sense for your peers to try and cheat you, they would publish states that give them less money than the current state.
 
 ## Is there an iOS version of Eclair Wallet ?
 No, and we do not have short term plans to release one.
