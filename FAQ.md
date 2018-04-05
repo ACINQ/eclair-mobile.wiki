@@ -18,3 +18,9 @@ Yes. Your seed (the 24 words that eclair will display when you start it for the 
 
 ## I already have installed the `testnet` version of Eclair Wallet. Can I also install the `mainnet` version ?
 Yes, they are 2 different, independent applications, with different identifiers and data directories. 
+
+## I think I have enough money, but eclair says "None of your Lightning channels has enough balance to send this payment" ?
+
+You cannot send all (or almost all) of your balance, you have to keep some of it:
+* you need to maintain a reserve (which you can see in the "Channel Details" view when you select a channel)
+* and you must also keep enough funds to pay for the on-chain bitcoin fees (the state of your channel has to be publishable, this is what enables you to close your channels whenever you want even if the peer you are connected to is gone).
