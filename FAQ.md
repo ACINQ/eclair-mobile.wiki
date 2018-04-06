@@ -32,4 +32,9 @@ There are 2 ways 2 close a channel:
 - mutual, or cooperative: both nodes are online and negociate a final onchain fee and publish a tx that immediately sends their funds back to their bitcoin wallet
 - unilateral or uncooperative: one node decides to close the channel (because the other node is not responding, or sent a bad message, ...). The node that closed the channel must wait until the closing tx has been confirmed a number of times (typically 144 confirmations, equivalent to 1 day, but it can be much more and this delay is set by the peer you connect to) before it can spend it and return the funds to the node's bitcoin wallet. This is automated and you don't have anything to do, eclair will monitor the blockchain and return the funds to your wallet as soon as possible. Of course you need to start the app for this to work. 
 
-Once the transaction that returns funds to your bitcoin wallet has been confirmed the channel will disappear from the channels tab. 
+Once the transaction that returns funds to your bitcoin wallet has been confirmed the channel will disappear from the channels tab.
+
+## Is it safe to delete the app, reinstall it and restore the seed ? Will I recover all my funds ?
+
+You will recover all your onchain funds, but **you will not recover the funds in your open channels**
+You must close your channels first. If one of the peers you are connected to is gone and you must "force close" the channels you've opened with them then you must wait until the closing transactions has been spent and the funds returned to your wallet (see the answser to the question above) .  
