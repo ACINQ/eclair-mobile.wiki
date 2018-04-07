@@ -25,6 +25,16 @@ You cannot send all (or almost all) of your balance, you have to keep some of it
 * you need to maintain a reserve (which you can see in the "Channel Details" view when you select a channel)
 * and you must also keep enough funds to pay for the on-chain bitcoin fees (the state of your channel has to be publishable, this is what enables you to close your channels whenever you want even if the peer you are connected to is gone).
 
+## Why does my >$5 payment to LN shops fails, while my <$1 payments to e.g. yalls work?
+
+That's probably a liquidity issue: everybody is trying to pay the same few merchants leading to channels quickly getting unbalanced.
+
+The current state of the network (mostly <$10 channels) doesn't really allow routing payments worth more than $5. The best solution currently would be to open a channel directly with the merchant you are trying to pay. As the network grows that kind of problem will disappear.
+
+## I'm trying to open channel to another node, but right now I'm locked at `WAIT_FOR_FUNDING_LOCKED`
+
+Depending on what node you are connecting to, they may require more confirmations that eclair, in that case you just need to wait.
+
 ## My channel was closed uncooperatively. Are my funds locked ? Do I need to do something to get them back ?
 
 There are 2 ways 2 close a channel:
