@@ -9,7 +9,9 @@ To address this without updating the app, we have modified an Electrum server so
 # How to:
 1. Change your phone's main DNS server to `52.50.104.59` using one of the two methods below
 2. Restart Eclair Wallet and enter your PIN
-3. You should see an incoming transaction shortly, and the channel will go to `CLOSED` once this transaction has reached 3 confirmations
+3. You should see an incoming transaction shortly
+4. At this point you can switch back to your normal DNS
+5. When the refund transaction reaches 3 confirmations, the corresponding channel will go to `CLOSED` and disappear from the list
 
 ## Method #1 (easier, using a third party app)
 
