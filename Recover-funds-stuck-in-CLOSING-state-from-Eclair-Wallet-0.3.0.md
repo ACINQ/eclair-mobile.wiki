@@ -1,0 +1,41 @@
+# Summary
+
+This method allows recovering funds from Eclair Wallet in case of an unilateral close (Local Commit). Due to a bug in Eclair Wallet 0.3.0, in some cases funds are not returned back to the on-chain wallet.
+
+The bug is due to Eclair Wallet sending a malformed request to Electrum servers, preventing the refund transaction to be published.
+
+To address this without updating the app, we have modified an Electrum server so that it understands Eclair Wallet's malformed request, and we will use DNS spoofing to make Eclair use our modified Electrum server instead of the regular ones.
+
+# How to:
+1. Change your DNS server to `52.50.104.59` using one of the two methods below
+2. Open Eclair Wallet
+3. You should see an incoming transaction shortly, and the channel will go to `CLOSED` once this transaction has reached 3 confirmations
+
+## Method #1 (easier, using a third party app)
+
+1. Install this app: [DNS Changer](https://play.google.com/store/apps/details?id=com.frostnerd.dnschanger)
+2. Open the app and set `DNS1`=`52.50.104.59`
+
+## Method #2 (more involved, no third party app)
+
+* First connect to any Wifi Hotspot
+* Navigate to `Settings > WiFi` from you Android phone
+* Press and hold on the wi-fi zone name that you wish to connect to ; then choose `Modify Network`
+
+![Modify Network](https://i.imgur.com/q16ztRv.png)
+
+* Scroll down and tap/check `Advanced Options` ; it will bring two more settings
+
+![Advanced Options](https://i.imgur.com/B3vkPfd.png)
+
+* Tap on `DHCP` and choose `Static`
+* Scroll down, and find DNS 1 ; edit the value to `52.50.104.59`
+
+![Change DNS 1 value](https://i.imgur.com/nUFvDqd.png)
+
+* You might need to disable and re-enable WiFi to take changes into account
+* Open `http://eclair.dns` in your browser, you should see this:
+```
+Eclair Wallet recovery DNS Configuration OK 
+```
+* Restart your phone to clear the DNS cache
