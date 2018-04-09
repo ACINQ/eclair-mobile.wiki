@@ -7,7 +7,7 @@ The bug is due to Eclair Wallet sending a malformed request to Electrum servers,
 To address this without updating the app, we have modified an Electrum server so that it understands Eclair Wallet's malformed request, and we use DNS spoofing to make Eclair use our modified Electrum server instead of the regular ones.
 
 # How to:
-1. Change your DNS server to `52.50.104.59` using one of the two methods below
+1. Change your phone's main DNS server to `52.50.104.59` using one of the two methods below
 2. Open Eclair Wallet
 3. You should see an incoming transaction shortly, and the channel will go to `CLOSED` once this transaction has reached 3 confirmations
 
