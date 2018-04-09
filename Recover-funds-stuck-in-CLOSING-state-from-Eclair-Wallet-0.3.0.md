@@ -1,6 +1,6 @@
 # Summary
 
-This method allows recovering funds from Eclair Wallet in case of an unilateral close (Local Commit). Due to a bug in Eclair Wallet 0.3.0, in some cases funds are not returned back to the on-chain wallet.
+This tutorial will help you recover funds from Eclair Wallet in case of an unilateral close (Local Commit). Due to a bug in Eclair Wallet 0.3.0, in some cases funds are not returned back to the on-chain wallet.
 
 The bug is due to Eclair Wallet sending a malformed request to Electrum servers, preventing the refund transaction to be published.
 
