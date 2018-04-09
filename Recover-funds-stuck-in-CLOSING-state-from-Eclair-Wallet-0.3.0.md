@@ -6,7 +6,7 @@ The bug is due to Eclair Wallet sending a malformed request to Electrum servers,
 
 To address this [without updating the app](https://twitter.com/acinq_co/status/982749521447936005), we have modified an Electrum server so that it understands Eclair Wallet's malformed request, and we use DNS spoofing to make Eclair use our modified Electrum server instead of the regular ones.
 
-# How to:
+# Step-by-step tutorial
 1. Change your phone's main DNS server to `52.50.104.59` using one of the two methods below
 2. Restart Eclair Wallet and enter your PIN
 3. You should see an incoming transaction shortly
