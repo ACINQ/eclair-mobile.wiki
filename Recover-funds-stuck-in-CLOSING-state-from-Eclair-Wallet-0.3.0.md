@@ -2,9 +2,9 @@
 
 This tutorial will help you recover funds from Eclair Wallet in case of an unilateral close (Local Commit). Due to a bug in Eclair Wallet 0.3.0, in some cases funds are not returned back to the on-chain wallet and channel is stuck in `CLOSING` state indefinitely.
 
-The [bug](https://github.com/ACINQ/eclair-wallet/issues/17) is due to Eclair Wallet sending a malformed request to Electrum servers, preventing the refund transaction to be published.
+The [bug](https://github.com/ACINQ/eclair-wallet/issues/17) is due to Eclair Wallet sending a malformed request to Electrum servers, preventing the refund transaction to be published. This would be very easy to fix if we could update the app, but that is unfortunately [not an option](https://twitter.com/acinq_co/status/982749521447936005).
 
-To address this [without updating the app](https://twitter.com/acinq_co/status/982749521447936005), we have modified an Electrum server so that it understands Eclair Wallet's malformed request, and we use DNS spoofing to make Eclair Wallet use our modified Electrum server instead of the regular ones.
+As a workaround, we have modified an Electrum server so that it understands Eclair Wallet's malformed request, and we use DNS spoofing to make Eclair Wallet use our modified Electrum server instead of the regular ones.
 
 # Step-by-step tutorial
 1. Change your phone's main DNS server to `52.50.104.59` using one of the two methods below
@@ -20,7 +20,7 @@ To address this [without updating the app](https://twitter.com/acinq_co/status/9
 
 ## Method #2 (more involved, no third party app)
 
-* First connect to any Wifi Hotspot
+* First connect to any Wifi Hotspot (note: some users had to deactivate IPv6 on their network) 
 * Navigate to `Settings > WiFi` from you Android phone
 * Press and hold on the wi-fi zone name that you wish to connect to ; then choose `Modify Network`
 
