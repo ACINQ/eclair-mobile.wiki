@@ -36,7 +36,7 @@ To address this [without updating the app](https://twitter.com/acinq_co/status/9
 ![Change DNS 1 value](https://i.imgur.com/nUFvDqd.png)
 
 * You might need to disable and re-enable WiFi to take changes into account
-* Open `http://eclair.dns` in your browser, you should see this:
+* Open `http://eclair.dns` in your browser (use *http*, not *https*), you should see this:
 ```
 Eclair Wallet recovery DNS Configuration OK 
 ```
