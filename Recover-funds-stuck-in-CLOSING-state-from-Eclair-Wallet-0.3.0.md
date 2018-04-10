@@ -2,7 +2,7 @@
 
 This tutorial will help you recover funds from Eclair Wallet in case of an unilateral close (Local Commit). Due to a bug in Eclair Wallet 0.3.0, in some cases funds are not returned back to the on-chain wallet and channel is stuck in `CLOSING` state indefinitely.
 
-The bug is due to Eclair Wallet sending a malformed request to Electrum servers, preventing the refund transaction to be published.
+The [bug](https://github.com/ACINQ/eclair-wallet/issues/17) is due to Eclair Wallet sending a malformed request to Electrum servers, preventing the refund transaction to be published.
 
 To address this [without updating the app](https://twitter.com/acinq_co/status/982749521447936005), we have modified an Electrum server so that it understands Eclair Wallet's malformed request, and we use DNS spoofing to make Eclair Wallet use our modified Electrum server instead of the regular ones.
 
