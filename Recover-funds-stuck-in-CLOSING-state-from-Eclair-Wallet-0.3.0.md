@@ -11,7 +11,7 @@ To address this [without updating the app](https://twitter.com/acinq_co/status/9
 2. Restart Eclair Wallet and enter your PIN
 3. You should see an incoming transaction shortly
 4. At this point you can switch back to your normal DNS
-5. When the refund transaction reaches 3 confirmations, the corresponding channel will go to `CLOSED` and disappear from the list
+5. When the refund transaction reaches 3 confirmations, the corresponding channel will move to state `CLOSED` and disappear from the list
 
 ## Method #1 (easier, using a third party app)
 
