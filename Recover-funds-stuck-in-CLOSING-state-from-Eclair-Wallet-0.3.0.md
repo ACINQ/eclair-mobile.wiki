@@ -8,10 +8,14 @@ As a workaround, we have modified an Electrum server so that it understands Ecla
 
 # Step-by-step tutorial
 1. Change your phone's main DNS server to `52.50.104.59` using one of the two methods below
-2. Restart Eclair Wallet and enter your PIN
-3. You should see an incoming transaction shortly
-4. At this point you can switch back to your normal DNS
-5. When the refund transaction reaches 3 confirmations, the corresponding channel will move to state `CLOSED` and disappear from the list
+2. Open `http://eclair.dns` in your browser (use *http*, not *https*), you should see this:
+```
+Eclair Wallet recovery DNS Configuration OK 
+```
+3. Restart Eclair Wallet and enter your PIN
+4. You should see an incoming transaction shortly
+5. At this point you can switch back to your normal DNS
+6. When the refund transaction reaches 3 confirmations, the corresponding channel will move to state `CLOSED` and disappear from the list
 
 ## Method #1 (easier, using a third party app)
 
@@ -36,8 +40,4 @@ As a workaround, we have modified an Electrum server so that it understands Ecla
 ![Change DNS 1 value](https://i.imgur.com/nUFvDqd.png)
 
 * You might need to disable and re-enable WiFi to take changes into account
-* Open `http://eclair.dns` in your browser (use *http*, not *https*), you should see this:
-```
-Eclair Wallet recovery DNS Configuration OK 
-```
 * Restart your phone to clear the DNS cache
