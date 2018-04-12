@@ -61,4 +61,16 @@ If some of your channels have been closed uncooperatively, the 144 blocks delay 
 ## I am using Eclair Wallet 0.3.0, and some of my channels have been stuck in `CLOSING` state for more than a day. How can I recover my funds ?
 
 Please follow this [tutorial](https://github.com/ACINQ/eclair-wallet/wiki/Recover-funds-stuck-in-CLOSING-state-from-Eclair-Wallet-0.3.0), and contact us on [gitter](https://gitter.im/ACINQ/eclair) if you need help.
+
+## Can I install the new Eclair Wallet 0.3.1 if I already have version 0.3.1 ?
+
+Yes. They are different, isolated applications with different data directories.
+ 
+## How do I upgrade from Eclair Wallet 0.3.0 to version 0.3.1 ?
+
+First you need to close all your channels in Eclair 0.3.0 and recover your funds. Follow the procedures described above, until all your channels are closed.
+Then you have 2 options:
+* restore your existing seed in Eclair 0.3.1. Once it is done, both versions of Eclair will show the same bitcoin balance, and you can safely uninstall Eclair 0.3.0
+* create a new seed in Eclair 0.3.1 and transfer all your funds: once you've created a new seed in Eclair 0.3.1, swipe to the `Your Bitcoin Address` tab on the left, and copy your bitcoin address. Go to Eclair 0.3.0, to the `Transaction History` tab, click on the `Send` icon in the bottom right corner and select `Paste a payment request`. You should now see your Eclair 0.3.1 address in the `To` field. Tick the `Empty Wallet` checkbox, which will fill the `amount` field with all your available funds (minus the onchain fee) and click `pay`. This will publish a transaction that transfers all your funds from your Eclair 0.3.0 wallet to your Eclair 0.3.1 wallet. Once this transaction is confirmed you can safely uninstall Eclair 0.3.0 
+
    
