@@ -14,7 +14,7 @@ No, see above: Eclair Wallet can only send payments so it does not make sense fo
 No, and we do not have short term plans to release one.
 
 ## Can I restore my seed on another bitcoin wallet ?
-Yes. Your seed (the 24 words that eclair will display when you start it for the first time) is a standard BIP49 seed, which can be restored on any BIP49 compliant wallet. With Electrum for example, you would choose "I already have a seed", tick the BIP39 checkbox,and then select BIP49.
+Yes. Your seed (the 24 words that eclair will display when you start it for the first time) is a standard BIP30 seed with a BIP49 derivation path, which can be restored on any BIP49 compliant wallet. With Electrum for example, you would choose "I already have a seed", tick the BIP39 checkbox,and then select BIP49.
 
 ## I already have installed the `testnet` version of Eclair Wallet. Can I also install the `mainnet` version ?
 Yes, they are 2 different, independent applications, with different identifiers and data directories. 
@@ -47,4 +47,18 @@ Once the transaction that returns funds to your bitcoin wallet has been confirme
 ## Is it safe to delete the app, reinstall it and restore the seed ? Will I recover all my funds ?
 
 You will recover all your onchain funds, but **you will not recover the funds in your open channels**
-You must close your channels first. If one of the peers you are connected to is gone and you must "force close" the channels you've opened with them then you must wait until the closing transactions has been spent and the funds returned to your wallet (see the answser to the question above) .  
+You must close your channels first. If one of the peers you are connected to is gone and you must "force close" the channels you've opened with them then you must wait until the closing transactions has been spent and the funds returned to your wallet (see the answser to the question above) .
+
+## I am using Eclair Wallet 0.3.0, which was pulled from Google Play Store. What am I supposed to do ?
+
+If you don't have any open channels, you can either send all your funds to another bitcoin wallet, or restore your 24 words seed on any BIP49 compliant wallet. You can then safely uninstall the application.
+
+If you do have open channels, you need to close them. If all the nodes you're connected to are online and you channels are in `NORMAL` state, you can close them cooperatively, and your funds will be returned to your wallet. It should take a few seconds. Once the closing transaction has been confirmed 6 times, your channels will be closed and will disappear from the `Lightning Channels` tab. You will then be in the "I don't have any open channels" case described above.
+
+If some of the nodes you are connected to are offline, you will need to close them uncooperatively, and then wait (typically 144 blocks, or about 1 day) before your funds can be returned to your bitcoin wallet.
+If some of your channels have been closed uncooperatively, the 144 blocks delay has passed, but your channels are still stuck in `CLOSING` state the please follow this [tutorial](https://github.com/ACINQ/eclair-wallet/wiki/Recover-funds-stuck-in-CLOSING-state-from-Eclair-Wallet-0.3.0), and contact us on [gitter](https://gitter.im/ACINQ/eclair) if you need help.
+
+## I am using Eclair Wallet 0.3.0, and some of my channels have been stuck in `CLOSING` state for more than a day. How can I recover my funds ?
+
+Please follow this [tutorial](https://github.com/ACINQ/eclair-wallet/wiki/Recover-funds-stuck-in-CLOSING-state-from-Eclair-Wallet-0.3.0), and contact us on [gitter](https://gitter.im/ACINQ/eclair) if you need help.
+   
