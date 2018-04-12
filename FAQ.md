@@ -51,25 +51,28 @@ You must close your channels first. If one of the peers you are connected to is 
 
 ## I am using Eclair Wallet 0.3.0, which was pulled from Google Play Store. What am I supposed to do ?
 
-If you don't have any open channels, you can either send all your funds to another bitcoin wallet, or restore your 24 words seed on any BIP49 compliant wallet. You can then safely uninstall the application.
+You should close all your open channels, recover your funds, install the new Eclair Wallet 0.3.1 application, transfer all your funds to Eclair Wallet 0.3.1 and then uninstall Eclair Wallet 0.3.0. Here is a step-by-step tutorial
+
+### Step 1: close all your channels
+   
+If you don't have any open channels, you can go directly to Step 3.
 
 If you do have open channels, you need to close them. If all the nodes you're connected to are online and you channels are in `NORMAL` state, you can close them cooperatively, and your funds will be returned to your wallet. It should take a few seconds. Once the closing transaction has been confirmed 6 times, your channels will be closed and will disappear from the `Lightning Channels` tab. You will then be in the "I don't have any open channels" case described above.
 
 If some of the nodes you are connected to are offline, you will need to close them uncooperatively, and then wait (typically 144 blocks, or about 1 day) before your funds can be returned to your bitcoin wallet.
-If some of your channels have been closed uncooperatively, the 144 blocks delay has passed, but your channels are still stuck in `CLOSING` state the please follow this [tutorial](https://github.com/ACINQ/eclair-wallet/wiki/Recover-funds-stuck-in-CLOSING-state-from-Eclair-Wallet-0.3.0), and contact us on [gitter](https://gitter.im/ACINQ/eclair) if you need help.
 
-## I am using Eclair Wallet 0.3.0, and some of my channels have been stuck in `CLOSING` state for more than a day. How can I recover my funds ?
+### Step 2: recover your funds
 
-Please follow this [tutorial](https://github.com/ACINQ/eclair-wallet/wiki/Recover-funds-stuck-in-CLOSING-state-from-Eclair-Wallet-0.3.0), and contact us on [gitter](https://gitter.im/ACINQ/eclair) if you need help.
+If all your channels we closed cooperatively, you have nothing to do. They are not displayed in the `Lightning Channels` tab anymore.
+If some of your channels have been closed uncooperatively, and the 144 blocks delay has passed, you should have recovered your funds and your channels should have been closed. They are not displayed in the `Lightning Channels` tab anymore.
+If some of your channels are still stuck in `CLOSING` state, even after the 144 blocks delay has passed the please follow this [tutorial](https://github.com/ACINQ/eclair-wallet/wiki/Recover-funds-stuck-in-CLOSING-state-from-Eclair-Wallet-0.3.0), and contact us on [gitter](https://gitter.im/ACINQ/eclair) if you need help.
 
-## Can I install the new Eclair Wallet 0.3.1 if I already have version 0.3.1 ?
+Once all your channels have been closed, go to step 3
 
-Yes. They are different, isolated applications with different data directories.
- 
-## How do I upgrade from Eclair Wallet 0.3.0 to version 0.3.1 ?
+### Step 3: transfer all your funds to Eclair Wallet 0.3.1
 
-First you need to close all your channels in Eclair 0.3.0 and recover your funds. Follow the procedures described above, until all your channels are closed.
-Then you have 2 options:
+Install Eclair Wallet 0.3.1 from Google Play. Eclair 0.3.0 and 0.3.1 are different, isolated applications with different data directories and can safely be installed side-by-side.
+Then you have 2 options: 
 * restore your existing seed in Eclair 0.3.1. Once it is done, both versions of Eclair will show the same bitcoin balance, and you can safely uninstall Eclair 0.3.0
 * create a new seed in Eclair 0.3.1 and transfer all your funds: once you've created a new seed in Eclair 0.3.1, swipe to the `Your Bitcoin Address` tab on the left, and copy your bitcoin address. Go to Eclair 0.3.0, to the `Transaction History` tab, click on the `Send` icon in the bottom right corner and select `Paste a payment request`. You should now see your Eclair 0.3.1 address in the `To` field. Tick the `Empty Wallet` checkbox, which will fill the `amount` field with all your available funds (minus the onchain fee) and click `pay`. This will publish a transaction that transfers all your funds from your Eclair 0.3.0 wallet to your Eclair 0.3.1 wallet. Once this transaction is confirmed you can safely uninstall Eclair 0.3.0 
 
