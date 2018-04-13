@@ -57,7 +57,7 @@ You should close all your open channels, recover your funds, install the new Ecl
    
 If you don't have any open channels, you can go directly to Step 3.
 
-If you do have open channels, you need to close them. If all the nodes you're connected to are online and you channels are in `NORMAL` state, you can close them cooperatively, and your funds will be returned to your wallet. It should take a few seconds. Once the closing transaction has been confirmed 6 times, your channels will be closed and will disappear from the `Lightning Channels` tab. You will then be in the "I don't have any open channels" case described above.
+If you do have open channels, you need to close them. If all the nodes you're connected to are online and you channels are in `NORMAL` state, you can close them cooperatively, and your funds will be returned to your wallet. It should take a few seconds. Once the closing transaction has been confirmed 3 times, your channels will be closed and will disappear from the `Lightning Channels` tab. You will then be in the "I don't have any open channels" case described above.
 
 If some of the nodes you are connected to are offline, you will need to close them uncooperatively, and then wait (typically 144 blocks, or about 1 day) before your funds can be returned to your bitcoin wallet.
 
