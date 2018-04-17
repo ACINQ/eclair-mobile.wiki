@@ -24,9 +24,9 @@ Eclair Wallet recovery DNS Configuration OK
 
 ## Method #2 (more involved, no third party app)
 
-* First connect to any Wifi Hotspot (note: some users had to deactivate IPv6 on their network) 
-* Navigate to `Settings > WiFi` from you Android phone
-* Press and hold on the wi-fi zone name that you wish to connect to ; then choose `Modify Network`
+* First connect to any Wi-Fi Hotspot (note: some users had to deactivate IPv6 on their network) 
+* Navigate to `Settings > Wi-Fi` from you Android phone
+* Press and hold on the Wi-Fi zone name that you wish to connect to ; then choose `Modify Network`
 
 ![Modify Network](https://i.imgur.com/q16ztRv.png)
 
@@ -39,5 +39,5 @@ Eclair Wallet recovery DNS Configuration OK
 
 ![Change DNS 1 value](https://i.imgur.com/nUFvDqd.png)
 
-* You might need to disable and re-enable WiFi to take changes into account
+* You might need to disable and re-enable Wi-Fi to take changes into account
 * Restart your phone to clear the DNS cache
