@@ -34,6 +34,11 @@ That's probably a liquidity issue: everybody is trying to pay the same few merch
 
 The current state of the network (mostly <$10 channels) doesn't really allow routing payments worth more than $5. The best solution currently would be to open a channel directly with the merchant you are trying to pay. As the network grows that kind of problem will disappear.
 
+## Why do some of my payments fail with an `expiry too big` error ?
+
+Each payment has an expiry, after which you get your money back if your peer has not replied. When you send a payment it will remain `pending` until it has expired, been completed, or failed. Eclair wallet will not send payment that have an expiry of more than a week (which means that payments could remain `pending` for more than a week !).
+Each node set its own delay that is added to the payment expiry, typically 144 blocks (one day), but some nodes set a very high delay (more than a week) which makes it nearly impossible to route payment through them unless the route is very short. 
+  
 ## I'm trying to open channel to another node, but right now I'm locked at `WAIT_FOR_FUNDING_LOCKED`
 
 Depending on what node you are connecting to, they may require more confirmations that eclair, in that case you just need to wait.
@@ -50,7 +55,7 @@ Once the transaction that returns funds to your bitcoin wallet has been confirme
 ## Is it safe to delete the app, reinstall it and restore the seed ? Will I recover all my funds ?
 
 You will recover all your onchain funds, but **you will not recover the funds in your open channels**
-You must close your channels first. If one of the peers you are connected to is gone and you must "force close" the channels you've opened with them then you must wait until the closing transactions has been spent and the funds returned to your wallet (see the answser to the question above) .
+You must close your channels first. If one of the peers you are connected to is gone and you must "force close" the channels you've opened with them then you must wait until the closing transactions has been spent and the funds returned to your wallet (see the answer to the question above) .
 
 ## I am using Eclair Wallet 0.3.0, which was pulled from Google Play Store. What am I supposed to do ?
 
