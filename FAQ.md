@@ -52,6 +52,14 @@ There are 2 ways 2 close a channel:
 
 Once the transaction that returns funds to your bitcoin wallet has been confirmed the channel will disappear from the channels tab.
 
+## My channel has been is `CLOSING` state for more than a day. I though that I would get my money back after 144 blocks ?
+
+If you are using eclair-wallet 0.3.0 on Android then please checkout the answer below.
+
+If you are using the desktop/server version of eclair, or a newer version of the mobile app, then it is most liekely because the peer you opened a channel with set a higher delay than the commonly used 144 blocks delay:
+the delay after which you get your funds back into your onchain bitcoin wallet (eclair is both a bitcoin wallet and a LN wallet) depends upon how the peer you connect to is configured. Most nodes use a fixed delay of 144 blocks (one day), but it can be changed by the node operator, and some implementations will compute a dynamic delay based upon the channel capacity (delays will be longer for larger channels) that could be as long as one week.
+
+
 ## Is it safe to delete the app, reinstall it and restore the seed ? Will I recover all my funds ?
 
 You will recover all your onchain funds, but **you will not recover the funds in your open channels**
