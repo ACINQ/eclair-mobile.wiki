@@ -62,7 +62,8 @@ the delay after which you get your funds back into your onchain bitcoin wallet (
 
 ## Is it safe to delete the app, reinstall it and restore the seed ? Will I recover all my funds ?
 
-You will recover all your onchain funds, but **you will not recover the funds in your open channels**
+You will recover all your onchain funds, but **you will not recover the funds in your open channels**.
+
 You must close your channels first. If one of the peers you are connected to is gone and you must "force close" the channels you've opened with them then you must wait until the closing transactions has been spent and the funds returned to your wallet (see the answer to the question above) .
 
 ## I am using Eclair Wallet 0.3.0, which was pulled from Google Play Store. What am I supposed to do ?
