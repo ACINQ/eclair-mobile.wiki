@@ -4,7 +4,7 @@ Yes it is. Eclair Wallet is a real, self-contained lightning node that runs on y
 ## Which version of Android is supported by Eclair Wallet ?
 Eclair Wallet requires Android 5.0 or higher
 
-## Can I receive payments with Eclair Wallet ?
+## Can I receive lightning payments with Eclair Wallet ?
 Not yet. Being able to receive payments means that you have to monitor the blockchain and react when your peer publishes an old state, which is both costly to implement and requires to be online typically once a day everyday, which may not be possible for mobile wallets that could be offline for days.
 
 ## I read that I can lose money if my node goes offline. Is it true ?
