@@ -86,9 +86,9 @@ If some of your channels are still stuck in `CLOSING` state, even after the 144 
 
 Once all your channels have been closed, go to step 3
 
-### Step 3: transfer all your funds to Eclair Wallet 0.3.1
+### Step 3: transfer all your funds to Eclair Wallet 0.3.+
 
-Install Eclair Wallet 0.3.1 from Google Play. Eclair 0.3.0 and 0.3.1 are different, isolated applications with different data directories and can safely be installed side-by-side.
+Install [Eclair Wallet 0.3.1+ from Google Play](https://play.google.com/store/apps/details?id=fr.acinq.eclair.wallet.mainnet2). Eclair 0.3.0 and 0.3.1+ are different, isolated applications with different data directories and can safely be installed side-by-side.
 Then you have 2 options: 
 * restore your existing seed in Eclair 0.3.1. Once it is done, both versions of Eclair will show the same bitcoin balance, and you can safely uninstall Eclair 0.3.0
 * create a new seed in Eclair 0.3.1 and transfer all your funds: once you've created a new seed in Eclair 0.3.1, swipe to the `Your Bitcoin Address` tab on the left, and copy your bitcoin address. Go to Eclair 0.3.0, to the `Transaction History` tab, click on the `Send` icon in the bottom right corner and select `Paste a payment request`. You should now see your Eclair 0.3.1 address in the `To` field. Tick the `Empty Wallet` checkbox, which will fill the `amount` field with all your available funds (minus the onchain fee) and click `pay`. This will publish a transaction that transfers all your funds from your Eclair 0.3.0 wallet to your Eclair 0.3.1 wallet. Once this transaction is confirmed you can safely uninstall Eclair 0.3.0 
