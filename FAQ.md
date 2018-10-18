@@ -60,11 +60,15 @@ If you are using the desktop/server version of eclair, or a newer version of the
 the delay after which you get your funds back into your onchain bitcoin wallet (eclair is both a bitcoin wallet and a LN wallet) depends upon how the peer you connect to is configured. Most nodes use a fixed delay of 144 blocks (one day), but it can be changed by the node operator, and some implementations will compute a dynamic delay based upon the channel capacity (delays will be longer for larger channels) that could be as long as one week.
 
 
-## Is it safe to delete the app, reinstall it and restore the seed ? Will I recover all my funds ?
+## Is it safe to delete the app, reinstall it and restore the seed? Will I recover all my funds?
 
-You will recover all your onchain funds, but **you will not recover the funds in your open channels**.
+As long as you have your seed recovery words, you will recover all your on-chain funds.
 
-You must close your channels first. If one of the peers you are connected to is gone and you must "force close" the channels you've opened with them then you must wait until the closing transactions has been spent and the funds returned to your wallet (see the answer to the question above) .
+For the funds locked in your lightning channels:
+
+* If you've enabled the lightning channels backup feature prior to deleting/reinstalling the application, you will be able to restore your channels later. When reinstalling the wallet with the same seed, you'll just need to allow the application to access your Google Drive account.
+
+* If you have not enabled the lightning channels backup feature, make sure that you've closed all your channels first before deleting the application. If one of the peers you are connected to is unreachable, you must "force-close" the channels you've opened with them, then wait until the closing transactions has been spent and the funds are returned to your wallet (see the answer to the question above).
 
 ## I am using Eclair Wallet 0.3.0, which was pulled from Google Play Store. What am I supposed to do ?
 
