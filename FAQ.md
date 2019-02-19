@@ -14,7 +14,7 @@ No, see above: Eclair Wallet can only send payments so it does not make sense fo
 No, and we do not have short term plans to release one.
 
 ## Can I restore my seed on another bitcoin wallet ?
-Yes. Your seed (the 24 words that eclair will display when you start it for the first time) is a standard BIP30 seed with a BIP49 derivation path, which can be restored on any BIP49 compliant wallet. With Electrum for example, you would choose "I already have a seed", tick the BIP39 checkbox,and then select BIP49.
+Yes. Your seed (the 12 words that eclair will display when you start it for the first time) is a standard BIP30 seed with a BIP49 derivation path, which can be restored on any BIP49 compliant wallet. With Electrum for example, you would choose "I already have a seed", tick the BIP39 checkbox,and then select BIP49.
 
 ## I don't see my eclair-wallet node on LN explorers ?
 Mobile nodes (and more generally terminal nodes that don't relay payments) are not public and will not be found by LN explorers. Other nodes won't have them in their routing table and won't display information about them.
