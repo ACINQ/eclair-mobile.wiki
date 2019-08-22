@@ -13,6 +13,16 @@ No, and we do not have short term plans to release one.
 ## Can I restore my seed on another bitcoin wallet ?
 Yes. Your seed (the 12 words that eclair will display when you start it for the first time) is a standard BIP39 seed with a BIP49 derivation path, which can be restored on any BIP49 compliant wallet. With Electrum for example, you would choose "I already have a seed", tick the BIP39 checkbox,and then select BIP49.
 
+## Is it safe to delete the app, reinstall it and restore the seed? Will I recover all my funds?
+
+As long as you have your seed recovery words, you will recover all your on-chain funds.
+
+For the funds locked in your lightning channels:
+
+* If you've enabled the lightning channels backup feature prior to deleting/reinstalling the application, you will be able to restore your channels later. When reinstalling the wallet with the same seed, you'll just need to allow the application to access your Google Drive account.
+
+* If you have not enabled the lightning channels backup feature, make sure that you've closed all your channels first before deleting the application. If one of the peers you are connected to is unreachable, you must "force-close" the channels you've opened with them, then wait until the closing transactions has been spent and the funds are returned to your wallet (see the answer to the question above).
+
 ## I don't see my Eclair Mobile node on LN explorers ?
 Mobile nodes (and more generally terminal nodes that don't relay payments) are not public and will not be found by LN explorers. Other nodes won't have them in their routing table and won't display information about them.
 
@@ -54,16 +64,6 @@ Once the transaction that returns funds to your bitcoin wallet has been confirme
 If you are using Eclair Wallet 0.3.0 on Android then please checkout the answer below.
 
 If you are using the new version (starting with version 0.3.1), you can check the refund delay in the channels details page. This value depends on the peer you connect to. This delay typically varies between 144 blocks (1 day) and 2000 blocks in extreme cases (2 weeks).
-
-## Is it safe to delete the app, reinstall it and restore the seed? Will I recover all my funds?
-
-As long as you have your seed recovery words, you will recover all your on-chain funds.
-
-For the funds locked in your lightning channels:
-
-* If you've enabled the lightning channels backup feature prior to deleting/reinstalling the application, you will be able to restore your channels later. When reinstalling the wallet with the same seed, you'll just need to allow the application to access your Google Drive account.
-
-* If you have not enabled the lightning channels backup feature, make sure that you've closed all your channels first before deleting the application. If one of the peers you are connected to is unreachable, you must "force-close" the channels you've opened with them, then wait until the closing transactions has been spent and the funds are returned to your wallet (see the answer to the question above).
 
 ## I am using Eclair Wallet 0.3.0, which was pulled from Google Play Store. What am I supposed to do ?
 
