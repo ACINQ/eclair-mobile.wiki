@@ -7,7 +7,7 @@ The [bug](https://github.com/ACINQ/eclair-wallet/issues/17) is due to Eclair Wal
 As a workaround, we have modified an Electrum server so that it understands Eclair Wallet's malformed request, and we use DNS spoofing to make Eclair Wallet use our modified Electrum server instead of the regular ones.
 
 # Step-by-step tutorial
-1. Change your phone's main DNS server to `3.90.186.5` using one of the two methods below
+1. Change your phone's main DNS server to `52.87.166.165` using one of the two methods below
 2. Open `http://eclair.dns` in your browser (use *http*, not *https*), you should see this:
 ```
 Eclair Wallet recovery DNS Configuration OK 
@@ -20,7 +20,7 @@ Eclair Wallet recovery DNS Configuration OK
 ## Method #1 (easier, using a third party app)
 
 1. Install this app: [DNS Changer](https://play.google.com/store/apps/details?id=com.frostnerd.dnschanger)
-2. Open the app and set `DNS1`=`3.90.186.5`
+2. Open the app and set `DNS1`=`52.87.166.165`
 
 ## Method #2 (more involved, no third party app)
 
@@ -35,7 +35,7 @@ Eclair Wallet recovery DNS Configuration OK
 ![Advanced Options](https://i.imgur.com/B3vkPfd.png)
 
 * Tap on `DHCP` and choose `Static`
-* Scroll down, and find DNS 1 ; edit the value to `3.90.186.5`
+* Scroll down, and find DNS 1 ; edit the value to `52.87.166.165`
 
 ![Change DNS 1 value](https://i.imgur.com/nUFvDqd.png)
 
